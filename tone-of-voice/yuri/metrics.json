@@ -1,0 +1,1191 @@
+{
+  "segments": {
+    "corpus/fala_venda.txt": {
+      "volume": {
+        "chars": 10661,
+        "words": 1907,
+        "sentences": 178,
+        "paragraphs": 73,
+        "words_per_paragraph": 26.1,
+        "sentences_per_paragraph": 2.4
+      },
+      "sentence_length": {
+        "mean": 10.7,
+        "median": 9.5,
+        "stdev": 6.5,
+        "p10": 3.0,
+        "p90": 20.0,
+        "share_pct": {
+          "short_lt8": 35.4,
+          "medium_8_15": 41.6,
+          "long_16_25": 20.8,
+          "xlong_gt25": 2.2
+        }
+      },
+      "lexicon": {
+        "avg_word_length": 4.38,
+        "long_word_share_pct": 20.8,
+        "ttr": 0.318,
+        "mattr": 0.719,
+        "mattr_window": 100,
+        "hapax_share_pct": 18.5,
+        "top_words": [
+          {
+            "word": "hoje",
+            "count": 22,
+            "per_1000": 11.54
+          },
+          {
+            "word": "gente",
+            "count": 15,
+            "per_1000": 7.87
+          },
+          {
+            "word": "estrutura",
+            "count": 14,
+            "per_1000": 7.34
+          },
+          {
+            "word": "quanto",
+            "count": 12,
+            "per_1000": 6.29
+          },
+          {
+            "word": "mês",
+            "count": 12,
+            "per_1000": 6.29
+          },
+          {
+            "word": "sentido",
+            "count": 11,
+            "per_1000": 5.77
+          },
+          {
+            "word": "tempo",
+            "count": 10,
+            "per_1000": 5.24
+          },
+          {
+            "word": "sente",
+            "count": 7,
+            "per_1000": 3.67
+          },
+          {
+            "word": "falta",
+            "count": 7,
+            "per_1000": 3.67
+          },
+          {
+            "word": "plano",
+            "count": 6,
+            "per_1000": 3.15
+          },
+          {
+            "word": "programa",
+            "count": 6,
+            "per_1000": 3.15
+          },
+          {
+            "word": "reserva",
+            "count": 6,
+            "per_1000": 3.15
+          },
+          {
+            "word": "financeira",
+            "count": 6,
+            "per_1000": 3.15
+          },
+          {
+            "word": "sobra",
+            "count": 6,
+            "per_1000": 3.15
+          },
+          {
+            "word": "precisa",
+            "count": 6,
+            "per_1000": 3.15
+          },
+          {
+            "word": "dúvida",
+            "count": 5,
+            "per_1000": 2.62
+          },
+          {
+            "word": "meses",
+            "count": 5,
+            "per_1000": 2.62
+          },
+          {
+            "word": "conta",
+            "count": 5,
+            "per_1000": 2.62
+          },
+          {
+            "word": "valor",
+            "count": 5,
+            "per_1000": 2.62
+          },
+          {
+            "word": "decisão",
+            "count": 5,
+            "per_1000": 2.62
+          },
+          {
+            "word": "dinheiro",
+            "count": 5,
+            "per_1000": 2.62
+          },
+          {
+            "word": "tira",
+            "count": 4,
+            "per_1000": 2.1
+          },
+          {
+            "word": "dashboard",
+            "count": 4,
+            "per_1000": 2.1
+          },
+          {
+            "word": "montou",
+            "count": 4,
+            "per_1000": 2.1
+          },
+          {
+            "word": "quero",
+            "count": 4,
+            "per_1000": 2.1
+          }
+        ],
+        "top_bigrams": [
+          {
+            "ngram": "a gente",
+            "count": 11
+          },
+          {
+            "ngram": "pra ti",
+            "count": 8
+          },
+          {
+            "ngram": "a estrutura",
+            "count": 8
+          },
+          {
+            "ngram": "a reserva",
+            "count": 6
+          },
+          {
+            "ngram": "a sobra",
+            "count": 6
+          },
+          {
+            "ngram": "sentido pra",
+            "count": 6
+          },
+          {
+            "ngram": "falta de",
+            "count": 5
+          },
+          {
+            "ngram": "você sente",
+            "count": 5
+          },
+          {
+            "ngram": "sente que",
+            "count": 5
+          },
+          {
+            "ngram": "quanto tempo",
+            "count": 4
+          },
+          {
+            "ngram": "teu cenário",
+            "count": 4
+          },
+          {
+            "ngram": "te apresentar",
+            "count": 4
+          }
+        ],
+        "top_trigrams": [
+          {
+            "ngram": "sentido pra ti",
+            "count": 6
+          },
+          {
+            "ngram": "plano de ação",
+            "count": 3
+          },
+          {
+            "ngram": "se fizer sentido",
+            "count": 2
+          },
+          {
+            "ngram": "tira das empresas",
+            "count": 2
+          },
+          {
+            "ngram": "um limite saudável",
+            "count": 2
+          },
+          {
+            "ngram": "falta de estrutura",
+            "count": 2
+          },
+          {
+            "ngram": "faça sentido pra",
+            "count": 2
+          },
+          {
+            "ngram": "serve pra consultar",
+            "count": 2
+          },
+          {
+            "ngram": "gasta esse tempo",
+            "count": 2
+          },
+          {
+            "ngram": "em quanto tempo",
+            "count": 2
+          },
+          {
+            "ngram": "sente que hoje",
+            "count": 2
+          }
+        ]
+      },
+      "punctuation_per_1000_words": {
+        "!": 1.57,
+        "?": 30.41,
+        "…": 3.67,
+        "—": 0.0,
+        "-": 0.0,
+        "(": 0.0,
+        ";": 0.0,
+        ":": 11.01,
+        "«»": 0.0,
+        "\"": 0.0
+      },
+      "expressive": {
+        "exclaim_sentence_share_pct": 1.7,
+        "question_sentence_share_pct": 32.6,
+        "emoji_per_1000_words": 0.0,
+        "top_emoji": [],
+        "caps_words_per_1000": 2.1,
+        "top_caps": [
+          "BPO",
+          "FELIZ",
+          "DEMAIS"
+        ]
+      },
+      "scripts": {
+        "share_pct": {
+          "latin": 100.0
+        },
+        "latin_in_cyrillic_context_pct": null,
+        "uk_marked_share_of_cyrillic_pct": null,
+        "ru_marked_share_of_cyrillic_pct": null
+      },
+      "structure": {
+        "headings": 0,
+        "list_items": 0,
+        "bold_marks": 0,
+        "blockquotes": 0
+      }
+    },
+    "corpus/mensagens_cliente.txt": {
+      "volume": {
+        "chars": 69936,
+        "words": 10042,
+        "sentences": 1088,
+        "paragraphs": 455,
+        "words_per_paragraph": 22.1,
+        "sentences_per_paragraph": 2.4
+      },
+      "sentence_length": {
+        "mean": 9.2,
+        "median": 7.0,
+        "stdev": 7.9,
+        "p10": 2.0,
+        "p90": 21.0,
+        "share_pct": {
+          "short_lt8": 54.1,
+          "medium_8_15": 27.8,
+          "long_16_25": 12.8,
+          "xlong_gt25": 5.2
+        }
+      },
+      "lexicon": {
+        "avg_word_length": 5.28,
+        "long_word_share_pct": 35.6,
+        "ttr": 0.159,
+        "mattr": 0.726,
+        "mattr_window": 100,
+        "hapax_share_pct": 7.3,
+        "top_words": [
+          {
+            "word": "despesas",
+            "count": 115,
+            "per_1000": 11.45
+          },
+          {
+            "word": "mês",
+            "count": 91,
+            "per_1000": 9.06
+          },
+          {
+            "word": "financeira",
+            "count": 77,
+            "per_1000": 7.67
+          },
+          {
+            "word": "estrutura",
+            "count": 68,
+            "per_1000": 6.77
+          },
+          {
+            "word": "receita",
+            "count": 66,
+            "per_1000": 6.57
+          },
+          {
+            "word": "sobra",
+            "count": 64,
+            "per_1000": 6.37
+          },
+          {
+            "word": "orçamento",
+            "count": 60,
+            "per_1000": 5.97
+          },
+          {
+            "word": "importante",
+            "count": 52,
+            "per_1000": 5.18
+          },
+          {
+            "word": "nome",
+            "count": 51,
+            "per_1000": 5.08
+          },
+          {
+            "word": "sessão",
+            "count": 40,
+            "per_1000": 3.98
+          },
+          {
+            "word": "cartão",
+            "count": 36,
+            "per_1000": 3.58
+          },
+          {
+            "word": "reserva",
+            "count": 36,
+            "per_1000": 3.58
+          },
+          {
+            "word": "processo",
+            "count": 36,
+            "per_1000": 3.58
+          },
+          {
+            "word": "ajuste",
+            "count": 32,
+            "per_1000": 3.19
+          },
+          {
+            "word": "ponto",
+            "count": 29,
+            "per_1000": 2.89
+          },
+          {
+            "word": "resultado",
+            "count": 29,
+            "per_1000": 2.89
+          },
+          {
+            "word": "meses",
+            "count": 29,
+            "per_1000": 2.89
+          },
+          {
+            "word": "dia",
+            "count": 28,
+            "per_1000": 2.79
+          },
+          {
+            "word": "lançamentos",
+            "count": 27,
+            "per_1000": 2.69
+          },
+          {
+            "word": "casa",
+            "count": 26,
+            "per_1000": 2.59
+          },
+          {
+            "word": "hoje",
+            "count": 26,
+            "per_1000": 2.59
+          },
+          {
+            "word": "próximos",
+            "count": 24,
+            "per_1000": 2.39
+          },
+          {
+            "word": "análise",
+            "count": 24,
+            "per_1000": 2.39
+          },
+          {
+            "word": "mensal",
+            "count": 24,
+            "per_1000": 2.39
+          },
+          {
+            "word": "longo",
+            "count": 24,
+            "per_1000": 2.39
+          }
+        ],
+        "top_bigrams": [
+          {
+            "ngram": "de r",
+            "count": 50
+          },
+          {
+            "ngram": "do mês",
+            "count": 45
+          },
+          {
+            "ngram": "estrutura financeira",
+            "count": 26
+          },
+          {
+            "ngram": "a estrutura",
+            "count": 25
+          },
+          {
+            "ngram": "a sobra",
+            "count": 25
+          },
+          {
+            "ngram": "despesas pessoais",
+            "count": 23
+          },
+          {
+            "ngram": "das despesas",
+            "count": 22
+          },
+          {
+            "ngram": "o orçamento",
+            "count": 22
+          },
+          {
+            "ngram": "r despesas",
+            "count": 19
+          },
+          {
+            "ngram": "ao longo",
+            "count": 19
+          },
+          {
+            "ngram": "de ajuste",
+            "count": 19
+          },
+          {
+            "ngram": "as despesas",
+            "count": 18
+          }
+        ],
+        "top_trigrams": [
+          {
+            "ngram": "um abraço oi",
+            "count": 11
+          },
+          {
+            "ngram": "abraço oi nome",
+            "count": 11
+          },
+          {
+            "ngram": "dia a dia",
+            "count": 10
+          },
+          {
+            "ngram": "cartão de crédito",
+            "count": 10
+          },
+          {
+            "ngram": "das despesas pessoais",
+            "count": 10
+          },
+          {
+            "ngram": "da reserva financeira",
+            "count": 9
+          },
+          {
+            "ngram": "nome e nome",
+            "count": 8
+          },
+          {
+            "ngram": "nome obrigado pela",
+            "count": 8
+          },
+          {
+            "ngram": "um ponto importante",
+            "count": 8
+          },
+          {
+            "ngram": "a próxima sessão",
+            "count": 8
+          },
+          {
+            "ngram": "disposição um abraço",
+            "count": 8
+          },
+          {
+            "ngram": "r a r",
+            "count": 8
+          }
+        ]
+      },
+      "punctuation_per_1000_words": {
+        "!": 0.0,
+        "?": 0.4,
+        "…": 0.2,
+        "—": 0.0,
+        "-": 1.79,
+        "(": 9.96,
+        ";": 1.1,
+        ":": 31.97,
+        "«»": 0.0,
+        "\"": 1.0
+      },
+      "expressive": {
+        "exclaim_sentence_share_pct": 0.0,
+        "question_sentence_share_pct": 0.4,
+        "emoji_per_1000_words": 0.0,
+        "top_emoji": [],
+        "caps_words_per_1000": 2.09,
+        "top_caps": [
+          "SELIC",
+          "PIX",
+          "DIAGNÓSTICO",
+          "GERAL",
+          "DISTRIBUIÇÃO",
+          "PRINCIPAL",
+          "DAS",
+          "DESPESAS",
+          "LEITURA",
+          "ESTRATÉGICA"
+        ]
+      },
+      "scripts": {
+        "share_pct": {
+          "latin": 100.0,
+          "other": 0.0
+        },
+        "latin_in_cyrillic_context_pct": null,
+        "uk_marked_share_of_cyrillic_pct": null,
+        "ru_marked_share_of_cyrillic_pct": null
+      },
+      "structure": {
+        "headings": 77,
+        "list_items": 400,
+        "bold_marks": 0,
+        "blockquotes": 0
+      }
+    },
+    "corpus/notas_sessao.txt": {
+      "volume": {
+        "chars": 6950,
+        "words": 1099,
+        "sentences": 110,
+        "paragraphs": 64,
+        "words_per_paragraph": 17.2,
+        "sentences_per_paragraph": 1.7
+      },
+      "sentence_length": {
+        "mean": 10.0,
+        "median": 9.0,
+        "stdev": 5.9,
+        "p10": 4.9,
+        "p90": 16.1,
+        "share_pct": {
+          "short_lt8": 40.9,
+          "medium_8_15": 47.3,
+          "long_16_25": 8.2,
+          "xlong_gt25": 3.6
+        }
+      },
+      "lexicon": {
+        "avg_word_length": 4.98,
+        "long_word_share_pct": 28.1,
+        "ttr": 0.462,
+        "mattr": 0.751,
+        "mattr_window": 100,
+        "hapax_share_pct": 30.8,
+        "top_words": [
+          {
+            "word": "escritório",
+            "count": 8,
+            "per_1000": 7.28
+          },
+          {
+            "word": "meses",
+            "count": 7,
+            "per_1000": 6.37
+          },
+          {
+            "word": "cartão",
+            "count": 7,
+            "per_1000": 6.37
+          },
+          {
+            "word": "reserva",
+            "count": 6,
+            "per_1000": 5.46
+          },
+          {
+            "word": "gastos",
+            "count": 6,
+            "per_1000": 5.46
+          },
+          {
+            "word": "quanto",
+            "count": 5,
+            "per_1000": 4.55
+          },
+          {
+            "word": "dia",
+            "count": 5,
+            "per_1000": 4.55
+          },
+          {
+            "word": "mês",
+            "count": 5,
+            "per_1000": 4.55
+          },
+          {
+            "word": "objetivo",
+            "count": 5,
+            "per_1000": 4.55
+          },
+          {
+            "word": "investimentos",
+            "count": 5,
+            "per_1000": 4.55
+          },
+          {
+            "word": "hoje",
+            "count": 5,
+            "per_1000": 4.55
+          },
+          {
+            "word": "caixa",
+            "count": 4,
+            "per_1000": 3.64
+          },
+          {
+            "word": "viagem",
+            "count": 4,
+            "per_1000": 3.64
+          },
+          {
+            "word": "plano",
+            "count": 4,
+            "per_1000": 3.64
+          },
+          {
+            "word": "prazo",
+            "count": 4,
+            "per_1000": 3.64
+          },
+          {
+            "word": "aumento",
+            "count": 4,
+            "per_1000": 3.64
+          },
+          {
+            "word": "sobra",
+            "count": 4,
+            "per_1000": 3.64
+          },
+          {
+            "word": "problema",
+            "count": 4,
+            "per_1000": 3.64
+          },
+          {
+            "word": "clareza",
+            "count": 4,
+            "per_1000": 3.64
+          },
+          {
+            "word": "tempo",
+            "count": 3,
+            "per_1000": 2.73
+          },
+          {
+            "word": "passo",
+            "count": 3,
+            "per_1000": 2.73
+          },
+          {
+            "word": "planejamento",
+            "count": 3,
+            "per_1000": 2.73
+          },
+          {
+            "word": "feito",
+            "count": 3,
+            "per_1000": 2.73
+          },
+          {
+            "word": "tirar",
+            "count": 3,
+            "per_1000": 2.73
+          },
+          {
+            "word": "despesas",
+            "count": 3,
+            "per_1000": 2.73
+          }
+        ],
+        "top_bigrams": [
+          {
+            "ngram": "de gastos",
+            "count": 4
+          },
+          {
+            "ngram": "o problema",
+            "count": 4
+          },
+          {
+            "ngram": "do escritório",
+            "count": 3
+          },
+          {
+            "ngram": "plano de",
+            "count": 3
+          },
+          {
+            "ngram": "longo prazo",
+            "count": 3
+          },
+          {
+            "ngram": "aumento de",
+            "count": 3
+          },
+          {
+            "ngram": "de receitas",
+            "count": 3
+          },
+          {
+            "ngram": "do cartão",
+            "count": 3
+          },
+          {
+            "ngram": "em julho",
+            "count": 3
+          },
+          {
+            "ngram": "falar sobre",
+            "count": 2
+          },
+          {
+            "ngram": "quanto tempo",
+            "count": 2
+          },
+          {
+            "ngram": "e mês",
+            "count": 2
+          }
+        ],
+        "top_trigrams": [
+          {
+            "ngram": "cartão de crédito",
+            "count": 2
+          },
+          {
+            "ngram": "dia a dia",
+            "count": 2
+          },
+          {
+            "ngram": "festas e show",
+            "count": 2
+          },
+          {
+            "ngram": "viagem em julho",
+            "count": 2
+          },
+          {
+            "ngram": "início do mês",
+            "count": 2
+          },
+          {
+            "ngram": "médio e longo",
+            "count": 2
+          },
+          {
+            "ngram": "e longo prazo",
+            "count": 2
+          },
+          {
+            "ngram": "reserva de emergência",
+            "count": 2
+          }
+        ]
+      },
+      "punctuation_per_1000_words": {
+        "!": 0.0,
+        "?": 5.46,
+        "…": 2.73,
+        "—": 0.0,
+        "-": 0.0,
+        "(": 11.83,
+        ";": 0.0,
+        ":": 10.01,
+        "«»": 0.0,
+        "\"": 1.82
+      },
+      "expressive": {
+        "exclaim_sentence_share_pct": 0.0,
+        "question_sentence_share_pct": 5.5,
+        "emoji_per_1000_words": 0.0,
+        "top_emoji": [],
+        "caps_words_per_1000": 10.92,
+        "top_caps": [
+          "BPO",
+          "KPI",
+          "OBJETIVO",
+          "PLANEJAMENTO",
+          "PRA",
+          "ELE",
+          "SUCESSO",
+          "DAQUI",
+          "ANO",
+          "PPD"
+        ]
+      },
+      "scripts": {
+        "share_pct": {
+          "latin": 100.0
+        },
+        "latin_in_cyrillic_context_pct": null,
+        "uk_marked_share_of_cyrillic_pct": null,
+        "ru_marked_share_of_cyrillic_pct": null
+      },
+      "structure": {
+        "headings": 0,
+        "list_items": 0,
+        "bold_marks": 0,
+        "blockquotes": 0
+      }
+    }
+  },
+  "total": {
+    "volume": {
+      "chars": 87551,
+      "words": 13048,
+      "sentences": 1376,
+      "paragraphs": 592,
+      "words_per_paragraph": 22.0,
+      "sentences_per_paragraph": 2.3
+    },
+    "sentence_length": {
+      "mean": 9.5,
+      "median": 7.0,
+      "stdev": 7.6,
+      "p10": 2.0,
+      "p90": 20.5,
+      "share_pct": {
+        "short_lt8": 50.7,
+        "medium_8_15": 31.2,
+        "long_16_25": 13.4,
+        "xlong_gt25": 4.7
+      }
+    },
+    "lexicon": {
+      "avg_word_length": 5.12,
+      "long_word_share_pct": 32.8,
+      "ttr": 0.153,
+      "mattr": 0.727,
+      "mattr_window": 100,
+      "hapax_share_pct": 7.0,
+      "top_words": [
+        {
+          "word": "despesas",
+          "count": 120,
+          "per_1000": 9.2
+        },
+        {
+          "word": "mês",
+          "count": 108,
+          "per_1000": 8.28
+        },
+        {
+          "word": "financeira",
+          "count": 85,
+          "per_1000": 6.51
+        },
+        {
+          "word": "estrutura",
+          "count": 84,
+          "per_1000": 6.44
+        },
+        {
+          "word": "sobra",
+          "count": 74,
+          "per_1000": 5.67
+        },
+        {
+          "word": "receita",
+          "count": 69,
+          "per_1000": 5.29
+        },
+        {
+          "word": "orçamento",
+          "count": 60,
+          "per_1000": 4.6
+        },
+        {
+          "word": "nome",
+          "count": 53,
+          "per_1000": 4.06
+        },
+        {
+          "word": "hoje",
+          "count": 53,
+          "per_1000": 4.06
+        },
+        {
+          "word": "importante",
+          "count": 53,
+          "per_1000": 4.06
+        },
+        {
+          "word": "reserva",
+          "count": 48,
+          "per_1000": 3.68
+        },
+        {
+          "word": "cartão",
+          "count": 43,
+          "per_1000": 3.3
+        },
+        {
+          "word": "meses",
+          "count": 41,
+          "per_1000": 3.14
+        },
+        {
+          "word": "sessão",
+          "count": 40,
+          "per_1000": 3.07
+        },
+        {
+          "word": "processo",
+          "count": 37,
+          "per_1000": 2.84
+        },
+        {
+          "word": "dia",
+          "count": 35,
+          "per_1000": 2.68
+        },
+        {
+          "word": "ponto",
+          "count": 33,
+          "per_1000": 2.53
+        },
+        {
+          "word": "ajuste",
+          "count": 32,
+          "per_1000": 2.45
+        },
+        {
+          "word": "quanto",
+          "count": 31,
+          "per_1000": 2.38
+        },
+        {
+          "word": "resultado",
+          "count": 30,
+          "per_1000": 2.3
+        },
+        {
+          "word": "longo",
+          "count": 29,
+          "per_1000": 2.22
+        },
+        {
+          "word": "vida",
+          "count": 28,
+          "per_1000": 2.15
+        },
+        {
+          "word": "casa",
+          "count": 28,
+          "per_1000": 2.15
+        },
+        {
+          "word": "lançamentos",
+          "count": 27,
+          "per_1000": 2.07
+        },
+        {
+          "word": "próximos",
+          "count": 26,
+          "per_1000": 1.99
+        }
+      ],
+      "top_bigrams": [
+        {
+          "ngram": "de r",
+          "count": 50
+        },
+        {
+          "ngram": "do mês",
+          "count": 48
+        },
+        {
+          "ngram": "a estrutura",
+          "count": 33
+        },
+        {
+          "ngram": "a sobra",
+          "count": 31
+        },
+        {
+          "ngram": "estrutura financeira",
+          "count": 27
+        },
+        {
+          "ngram": "despesas pessoais",
+          "count": 23
+        },
+        {
+          "ngram": "das despesas",
+          "count": 22
+        },
+        {
+          "ngram": "o orçamento",
+          "count": 22
+        },
+        {
+          "ngram": "as despesas",
+          "count": 20
+        },
+        {
+          "ngram": "ao longo",
+          "count": 20
+        },
+        {
+          "ngram": "r despesas",
+          "count": 19
+        },
+        {
+          "ngram": "sobra mensal",
+          "count": 19
+        }
+      ],
+      "top_trigrams": [
+        {
+          "ngram": "dia a dia",
+          "count": 13
+        },
+        {
+          "ngram": "cartão de crédito",
+          "count": 12
+        },
+        {
+          "ngram": "um abraço oi",
+          "count": 11
+        },
+        {
+          "ngram": "abraço oi nome",
+          "count": 11
+        },
+        {
+          "ngram": "das despesas pessoais",
+          "count": 10
+        },
+        {
+          "ngram": "da reserva financeira",
+          "count": 9
+        },
+        {
+          "ngram": "nome e nome",
+          "count": 8
+        },
+        {
+          "ngram": "nome obrigado pela",
+          "count": 8
+        },
+        {
+          "ngram": "um ponto importante",
+          "count": 8
+        },
+        {
+          "ngram": "a próxima sessão",
+          "count": 8
+        },
+        {
+          "ngram": "disposição um abraço",
+          "count": 8
+        },
+        {
+          "ngram": "r a r",
+          "count": 8
+        }
+      ]
+    },
+    "punctuation_per_1000_words": {
+      "!": 0.23,
+      "?": 5.21,
+      "…": 0.92,
+      "—": 0.0,
+      "-": 1.38,
+      "(": 8.66,
+      ";": 0.84,
+      ":": 27.05,
+      "«»": 0.0,
+      "\"": 0.92
+    },
+    "expressive": {
+      "exclaim_sentence_share_pct": 0.2,
+      "question_sentence_share_pct": 4.9,
+      "emoji_per_1000_words": 0.0,
+      "top_emoji": [],
+      "caps_words_per_1000": 2.84,
+      "top_caps": [
+        "BPO",
+        "SELIC",
+        "FELIZ",
+        "DEMAIS",
+        "PIX",
+        "DIAGNÓSTICO",
+        "GERAL",
+        "DISTRIBUIÇÃO",
+        "PRINCIPAL",
+        "DAS"
+      ]
+    },
+    "scripts": {
+      "share_pct": {
+        "latin": 100.0,
+        "other": 0.0
+      },
+      "latin_in_cyrillic_context_pct": null,
+      "uk_marked_share_of_cyrillic_pct": null,
+      "ru_marked_share_of_cyrillic_pct": null
+    },
+    "structure": {
+      "headings": 77,
+      "list_items": 400,
+      "bold_marks": 0,
+      "blockquotes": 0
+    }
+  }
+}

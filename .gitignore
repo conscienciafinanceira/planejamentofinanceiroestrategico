@@ -1,0 +1,6 @@
+# Material bruto e corpus com dados de clientes: nunca vai para o GitHub
+tone-of-voice/*/raw/
+tone-of-voice/*/corpus/
+tone-of-voice/*/real.txt
+tone-of-voice/*/key.json
+tone-of-voice/*/quiz.md
