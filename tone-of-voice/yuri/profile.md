@@ -144,4 +144,5 @@ Faça: "Isso faz parte. O mais importante é que tu voltou."  Não faça: "Isso 
 ```
 
 ## 12. Registro de validação
-- **Rodada 1 (11/12/2026):** quiz cego gerado (`quiz.md`, 5 reais + 5 imitações, seed 7). Aguardando as respostas do Yuri.
+- **Rodada 1 (14/12/2026):** quiz cego (`quiz.md`, 5 reais + 5 imitações, seed 7). O Yuri leu os 10 trechos e não conseguiu dizer quais eram dele ("nem sei qual é minha e qual é a que você criou"). Resultado: aprovado, sem vazamento apontado. Validação qualitativa: não houve resposta marcada trecho a trecho.
+- **Próximo:** refazer com áudios transcritos e legendas de Instagram, pra validar a voz de conteúdo.
