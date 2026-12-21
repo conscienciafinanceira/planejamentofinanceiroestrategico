@@ -45,6 +45,7 @@ Depois, vamos para o Bloco 1: destaques.
 | Todo domingo | 30 min de planejamento | Planejamento |
 
 ## Lista "Mês 2" (não fazer agora)
+> Lista completa e links guardados em `03-guardado-para-depois.md`.
 - Skill de carrossel no Claude Code (prevista para a semana 2/3)
 - Skill de edição de Reels no Claude Code
 - Agente de pesquisa automático semanal
